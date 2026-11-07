@@ -3,7 +3,7 @@ import "./globals.css";
 import { Metadata } from "next";
 
 const iranYekan = LocalFont({
-  src: "../../public/fonts/yekan.ttf",
+  src: "../../public/fonts/Vazir-Light-FD-WOL.ttf",
 });
 
 export const metadata: Metadata = {
@@ -14,7 +14,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="fa" className={`${iranYekan.className} h-full antialiased`}>
-      <body className="min-h-full w-full flex flex-col">{children}</body>
+      <body className="min-h-full w-full flex flex-col">
+        {" "}
+        <main>{children}</main>
+      </body>
     </html>
   );
 }

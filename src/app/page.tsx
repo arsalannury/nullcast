@@ -4,9 +4,7 @@ import Image from "next/image";
 const Home = () => {
   return (
     <>
-      <main>
-        <Navbar />
-      </main>
+      <Navbar />
     </>
   );
 };
