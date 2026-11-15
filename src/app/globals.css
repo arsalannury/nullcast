@@ -5,6 +5,7 @@
 }
 
 body {
+  user-select: none;
   background: #ededed;
   color: #444444;
 }
