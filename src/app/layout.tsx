@@ -6,6 +6,8 @@ const iranYekan = LocalFont({
   src: "../../public/fonts/Vazir-Light-FD-WOL.ttf",
 });
 
+
+
 export const metadata: Metadata = {
   title: "نال کست",
   description: "جایی برای گوش کردن به آنچه ارزش شنیدن دارد",
