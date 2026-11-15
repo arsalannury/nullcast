@@ -13,7 +13,7 @@ const Hero = () => {
       <div
         style={{
                   backgroundRepeat: "no-repeat",
-                  backgroundImage: 'url(/images/pattern.png)',
+                  backgroundImage: 'url(/images/pattern2.webp)',
                   backgroundSize: "contain",
             backgroundPosition:"bottom center"
         }}
