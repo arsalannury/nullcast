@@ -1,7 +1,6 @@
 import localFont from "next/font/local";
 import CurlyLeft from "../../../public/images/curly-left.png";
 import CurlyRight from "../../../public/images/curly-right.png";
-import Minimal from "../../../public/images/minimal.webp";
 import Image from "next/image";
 
 const vazirBold = localFont({
