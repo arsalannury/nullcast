@@ -2,6 +2,9 @@
 
 @theme {
   --color-blue: #1046bc;
+  --font-primary: var(--vazir-light);
+  --font-secondary: var(--hamishe-bold);
+  --font-alternative: var(--sans-bold);
 }
 
 body {

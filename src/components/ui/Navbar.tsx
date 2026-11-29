@@ -10,7 +10,7 @@ const Navbar = () => {
   return (
     <>
       <div
-        className="w-[80%] min-h-20 bg-white/60 backdrop-blur-md border
+        className="w-[80%] min-h-20 bg-white/60 backdrop-blur-md border font-primary
              border-white/90 border-solid rounded-xl my-10 mx-auto flex items-center justify-between"
       >
         <Search size={25} className="cursor-pointer ml-3" />

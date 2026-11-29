@@ -3,21 +3,17 @@ import CurlyLeft from "../../../public/images/curly-left.png";
 import CurlyRight from "../../../public/images/curly-right.png";
 import Image from "next/image";
 
-const vazirBold = localFont({
-  src: "../../../public/fonts/Digi Hamishe Bold.ttf",
-});
-
 const Hero = () => {
   return (
     <>
       <div
         style={{
-                  backgroundRepeat: "no-repeat",
-                  backgroundImage: 'url(/images/pattern2.webp)',
-                  backgroundSize: "contain",
-                  backgroundPosition:"bottom center"
+          backgroundRepeat: "no-repeat",
+          backgroundImage: "url(/images/pattern2.webp)",
+          backgroundSize: "contain",
+          backgroundPosition: "bottom center",
         }}
-        className={`w-full h-[80vh] flex items-center justify-center flex-col gap-18 ${vazirBold.className}`}
+        className={`w-full h-[80vh] flex items-center justify-center flex-col gap-18 font-secondary`}
       >
         <p className="text-8xl font-bold">
           <span className="bg-blue text-white px-2 rounded-[3px]">
@@ -32,8 +28,8 @@ const Hero = () => {
           تو نال کست قراره راجع به همه چی حرف بزنیم
           <Image src={CurlyRight} className="w-10" alt="curly-two" />
         </p>
-          </div>
-          {/* <Image alt="tes" src={Minimal} /> */}
+      </div>
+      {/* <Image alt="tes" src={Minimal} /> */}
     </>
   );
 };
