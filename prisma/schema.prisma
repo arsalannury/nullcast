@@ -1,0 +1,49 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+
+model Episode {
+  id             String    @id @default(cuid())
+
+  // Acast information
+  acastEpisodeId String    @unique
+  rssGuid        String?
+  title          String
+  subtitle       String?
+  description    String?
+  coverImage     String?
+  audioUrl       String?
+  audioMimeType  String?
+  audioFileSize  Int?
+  episodeUrl     String?
+
+  // Episode information
+  slug           String    @unique
+  duration       Int?
+  publishedAt    DateTime?
+  season         Int?
+  episodeNumber  Int?
+  episodeType    String?
+
+  // Website management
+  isPublished    Boolean   @default(false)
+
+  // Synchronization
+  syncedAt       DateTime?
+
+  // Timestamps
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+}
+
