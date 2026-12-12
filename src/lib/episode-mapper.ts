@@ -54,7 +54,9 @@ export function mapRssEpisode(item: RssItem) {
     publishedDate && !Number.isNaN(publishedDate.getTime())
       ? publishedDate
       : null;
-
+console.log(
+  `https://embed.acast.com/${item["acast:showId"]}/${acastEpisodeId}`
+);
   return {
     acastEpisodeId,
     rssGuid: rssGuid || null,
