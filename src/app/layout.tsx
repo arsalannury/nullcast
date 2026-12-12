@@ -1,10 +1,7 @@
 import LocalFont from "next/font/local";
 import "./globals.css";
 import { Metadata } from "next";
-
-const iranYekan = LocalFont({
-  src: "../../public/fonts/yekan.ttf",
-});
+import { vazirLight, hamisheBold, sansBold } from "@/fonts";
 
 export const metadata: Metadata = {
   title: "نال کست",
@@ -13,8 +10,14 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="fa" className={`${iranYekan.className} h-full antialiased`}>
-      <body className="min-h-full flex flex-col">{children}</body>
+    <html
+      lang="fa"
+      className={`${vazirLight.variable} ${hamisheBold.variable} ${sansBold.variable} h-full antialiased`}
+    >
+      <body className="min-h-full w-full flex flex-col">
+        {" "}
+        <main>{children}</main>
+      </body>
     </html>
   );
 }
